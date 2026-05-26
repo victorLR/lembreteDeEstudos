@@ -1,0 +1,59 @@
+Fase 1 — Back-end Java base completo
+Revisão Lambdas
+Streams
+Testes unitários + JUnit
+Cobertura de testes
+Mocks + TDD
+Projeto 2 Back-end
+PostgreSQL
+SQL DDL/DML/DQL
+Joins, índices e chaves estrangeiras
+Java + Banco de Dados
+Projeto 3 conexão Java/BD
+ORM e JPA com Hibernate
+JPA avançado + relacionamentos
+MongoDB
+Spring Boot básico
+Microserviços
+Docker em microserviços
+
+Fase 2 — Back-end Java especialista
+Big O + Estruturas de dados
+Recursão e programação dinâmica
+Algoritmos gulosos e backtracking
+Clean Code + testes avançados
+Arquitetura monólito vs microserviços
+Docker + CI/CD
+Mensageria assíncrona + filas
+Observabilidade: logs e métricas
+API Gateway
+Consistência eventual
+System Design
+Entrevistas de código e comportamento
+Revisão geral Back-End
+DIA LIVRE — comemorar fase especialista
+
+Fase 3 — Front-End enxuto
+Git + GitHub
+HTML
+CSS
+JavaScript moderno (ES6+)
+DOM e eventos
+CSS responsivo
+Bootstrap
+SASS
+TypeScript
+React
+Redux + RTK Query
+React Testing Library
+Cypress E2E
+Projeto React completo
+
+Fase 4 — Projetos de portfólio
+API REST com Spring Boot + PostgreSQL
+Dashboard React com TypeScript
+Autenticação JWT full-stack
+Revisão e LinkedIn
+Atualizar GitHub
+Simular entrevista
+Planejamento 2027

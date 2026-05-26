@@ -1,0 +1,482 @@
+{
+  "2026-05-22": [
+    "Revisão rápida: Lambdas Parte 1 (aula 19.2 e 19.3)"
+  ],
+  "2026-05-25": [
+    "Lambdas Parte 1 completa + exercício (19.4 + 19.5)"
+  ],
+  "2026-05-26": [
+    "Lambdas Parte 2 — aulas 20.2 e 20.3"
+  ],
+  "2026-05-27": [
+    "Exercício Lambdas Parte 2 (20.4)"
+  ],
+  "2026-05-28": [
+    "Streams — aulas 21.1, 21.2, 21.3"
+  ],
+  "2026-05-29": [
+    "Testes unitários + JUnit (22.1, 22.2)"
+  ],
+  "2026-06-01": [
+    "Cobertura de testes + exercício (22.3, 22.4)"
+  ],
+  "2026-06-02": [
+    "Mocks + TDD (23.1, 23.2)"
+  ],
+  "2026-06-03": [
+    "Exercício TDD (23.3)"
+  ],
+  "2026-06-04": [
+    "PROJETO 2 — Parte 1 (24.1, 24.2)"
+  ],
+  "2026-06-05": [
+    "Finaliza Projeto 2 (24.3, 24.4)"
+  ],
+  "2026-06-08": [
+    "Banco de dados: PostgreSQL (25.1, 25.2, 25.3)"
+  ],
+  "2026-06-09": [
+    "SQL Parte 1 — DDL, DML, DQL (26.1, 26.2, 26.3)"
+  ],
+  "2026-06-10": [
+    "Exercício SQL Parte 1 (26.4)"
+  ],
+  "2026-06-11": [
+    "SQL Parte 2 — Indexes, FK, Joins (27.1, 27.2, 27.3, 27.4)"
+  ],
+  "2026-06-12": [
+    "Exercício SQL Parte 2 (27.5)"
+  ],
+  "2026-06-15": [
+    "PROJETO 3 Parte 1 — Conexão Java/BD (28.1 a 28.3)"
+  ],
+  "2026-06-16": [
+    "PROJETO 3 — Testes com SQL (28.4, 28.5)"
+  ],
+  "2026-06-17": [
+    "Exercício Projeto 3 P1 (28.6)"
+  ],
+  "2026-06-18": [
+    "PROJETO 3 Parte 2 — (29.1, 29.2)"
+  ],
+  "2026-06-19": [
+    "Testes de integração (29.3, 29.4, 29.5)"
+  ],
+  "2026-06-22": [
+    "ORM e JPA — conceito + Hibernate (30.1, 30.2, 30.3)"
+  ],
+  "2026-06-23": [
+    "Exercício ORM (30.4)"
+  ],
+  "2026-06-24": [
+    "Modelagem de entidades (31.1, 31.2, 31.3)"
+  ],
+  "2026-06-25": [
+    "Exercício Modelagem (31.4)"
+  ],
+  "2026-06-26": [
+    "JPA Avançado — relacionamentos (32.1, 32.2)"
+  ],
+  "2026-06-29": [
+    "JPQL e Criteria (32.3, 32.4, 32.5)"
+  ],
+  "2026-06-30": [
+    "MongoDB — intro + exemplos (33.1, 33.2, 33.3)"
+  ],
+  "2026-07-01": [
+    "Exercício MongoDB (33.4)"
+  ],
+  "2026-07-02": [
+    "PROJETO 4 — Parte 1 (34.1, 34.2)"
+  ],
+  "2026-07-03": [
+    "PROJETO 4 — Parte 2 (34.3, 34.4)"
+  ],
+  "2026-07-06": [
+    "Testes Parte 3 — multi-banco (35.1 a 35.4)"
+  ],
+  "2026-07-07": [
+    "Maven completo (36.1 a 36.5) + exercício"
+  ],
+  "2026-07-08": [
+    "Spring Boot — o que é + exemplos (39.1 a 39.4)"
+  ],
+  "2026-07-09": [
+    "Exercício Spring Boot (39.5)"
+  ],
+  "2026-07-10": [
+    "Microserviços — teoria + código (40.1 a 40.4)"
+  ],
+  "2026-07-13": [
+    "Exercício microserviços (40.5)"
+  ],
+  "2026-07-14": [
+    "Criando microserviços (41.1, 41.2, 41.3)"
+  ],
+  "2026-07-15": [
+    "Exercício (41.4)"
+  ],
+  "2026-07-16": [
+    "Docker nos microserviços (42.2, 42.3, 42.4)"
+  ],
+  "2026-07-17": [
+    "BigO + Estruturas de dados P1 (1.1 a 1.3)"
+  ],
+  "2026-07-20": [
+    "Estruturas de dados P2 e P3 (1.4 a 1.6)"
+  ],
+  "2026-07-21": [
+    "Exercício + Recursividade (2.1)"
+  ],
+  "2026-07-22": [
+    "Programação dinâmica (2.2, 2.3)"
+  ],
+  "2026-07-23": [
+    "Backtracking + Algoritmos gulosos (3.1 a 3.4)"
+  ],
+  "2026-07-24": [
+    "Código limpo (4.1, 4.2)"
+  ],
+  "2026-07-27": [
+    "Como e por que testar (5.1, 5.2)"
+  ],
+  "2026-07-28": [
+    "TDD avançado + Documentação (5.3, 5.4)"
+  ],
+  "2026-07-29": [
+    "Arquitetura: monólito vs microserviços (6.1 a 6.4)"
+  ],
+  "2026-07-30": [
+    "Exercício arquitetura (6.5)"
+  ],
+  "2026-07-31": [
+    "Containers + Docker (7.1, 7.2)"
+  ],
+  "2026-08-03": [
+    "CI/CD — integração e entrega contínua (7.3, 7.4)"
+  ],
+  "2026-08-04": [
+    "Os 12 fatores (8.1 a 8.4)"
+  ],
+  "2026-08-05": [
+    "Construindo primeiro serviço — requisitos (9.1 a 9.5)"
+  ],
+  "2026-08-06": [
+    "Construindo serviço de animais (9.6 a 9.8)"
+  ],
+  "2026-08-07": [
+    "Mensageria assíncrona — Filas (10.1, 10.2)"
+  ],
+  "2026-08-10": [
+    "Mensageria — Eventos (10.3, 10.4)"
+  ],
+  "2026-08-11": [
+    "Feature flags (10.5, 10.6)"
+  ],
+  "2026-08-12": [
+    "Observabilidade — logs e métricas (11.1, 11.2)"
+  ],
+  "2026-08-13": [
+    "Descoberta de serviços (11.3, 11.4)"
+  ],
+  "2026-08-14": [
+    "API Gateways (11.5, 11.6)"
+  ],
+  "2026-08-17": [
+    "Consistência eventual P1 e P2 (12.1, 12.2)"
+  ],
+  "2026-08-18": [
+    "Consistência eventual P3 + CDN (12.3, 12.4)"
+  ],
+  "2026-08-19": [
+    "Domínios e contextos (13.1 a 13.3)"
+  ],
+  "2026-08-20": [
+    "Padrão de estrangulamento (13.4 a 13.6)"
+  ],
+  "2026-08-21": [
+    "Estrangulamento P4 e P5 (13.7, 13.8)"
+  ],
+  "2026-08-24": [
+    "4 fases do design + Instagram (14.1, 14.2)"
+  ],
+  "2026-08-25": [
+    "System Design do Twitter (14.3)"
+  ],
+  "2026-08-26": [
+    "Projeto final — explicação (15.1)"
+  ],
+  "2026-08-27": [
+    "Projeto final — mão na massa (15.2)"
+  ],
+  "2026-08-28": [
+    "Processo seletivo + entrevista de código (16.1, 16.2)"
+  ],
+  "2026-08-31": [
+    "Entrevista comportamental (16.3)"
+  ],
+  "2026-09-01": [
+    "Entrevista de arquitetura (16.4)"
+  ],
+  "2026-09-02": [
+    "Revisão geral Back-End"
+  ],
+  "2026-09-03": [
+    "DIA LIVRE — comemorar a fase back-end!"
+  ],
+  "2026-09-04": [
+    "Git: terminal, commits, logs (2.1, 2.2, 2.3)"
+  ],
+  "2026-09-07": [
+    "Git: branches, merge, GitHub (2.4, 2.5, 2.6, 2.7)"
+  ],
+  "2026-09-08": [
+    "HTML: estrutura, textos, containers (3.1, 3.2, 3.3)"
+  ],
+  "2026-09-09": [
+    "HTML: tabelas, formulários, mídias (3.4 a 3.8)"
+  ],
+  "2026-09-10": [
+    "Exercício HTML"
+  ],
+  "2026-09-11": [
+    "CSS: sintaxe, seletores, box model (4.1, 4.2, 4.3)"
+  ],
+  "2026-09-14": [
+    "CSS: display, position, cores (4.4, 4.5, 4.6, 4.7)"
+  ],
+  "2026-09-15": [
+    "CSS: textos + exercício (4.8)"
+  ],
+  "2026-09-16": [
+    "PROJETO 1 — cabeçalho + seção sobre (5.1, 5.2, 5.3)"
+  ],
+  "2026-09-17": [
+    "Projeto 1 — formulário + deploy (5.4, 5.5)"
+  ],
+  "2026-09-18": [
+    "JS: variáveis, tipos, arrays (6.1, 6.2, 6.3, 6.4)"
+  ],
+  "2026-09-21": [
+    "JS: laços, condicionais, funções (6.5, 6.6, 6.7)"
+  ],
+  "2026-09-22": [
+    "JS: escopo e closures + exercício (6.8)"
+  ],
+  "2026-09-23": [
+    "DOM: seleção de elementos (7.1, 7.2)"
+  ],
+  "2026-09-24": [
+    "DOM: formulários, eventos, estilos (7.3, 7.4, 7.5)"
+  ],
+  "2026-09-25": [
+    "PROJETO 2 completo (8.1 a 8.5)"
+  ],
+  "2026-09-28": [
+    "CSS Responsivo: viewport, unidades, breakpoints (11.1 a 11.3)"
+  ],
+  "2026-09-29": [
+    "CSS Responsivo: Grid + layout fixo para responsivo (11.6, 11.7)"
+  ],
+  "2026-09-30": [
+    "Bootstrap: grid, tipografia, tabelas (12.1 a 12.4)"
+  ],
+  "2026-10-01": [
+    "Bootstrap: botões, forms, acordeão (12.5 a 12.9)"
+  ],
+  "2026-10-02": [
+    "Bootstrap Avançado: cards, carousel, modal (13.1 a 13.4)"
+  ],
+  "2026-10-05": [
+    "Bootstrap: navbar, abas, toasts (13.5, 13.6, 13.7)"
+  ],
+  "2026-10-06": [
+    "PROJETO 3 — menu responsivo + carousel (14.1 a 14.3)"
+  ],
+  "2026-10-07": [
+    "Projeto 3 — seções cardápio + contato (14.4, 14.5, 14.6)"
+  ],
+  "2026-10-08": [
+    "SASS: sintaxe, variáveis, módulos (15.1 a 15.4)"
+  ],
+  "2026-10-09": [
+    "SASS: mixins, funções (15.5, 15.6)"
+  ],
+  "2026-10-12": [
+    "ES6+: métodos de arrays + arrow functions (25.2, 25.3)"
+  ],
+  "2026-10-13": [
+    "ES6+: spread/rest + map/set (25.4, 25.5)"
+  ],
+  "2026-10-14": [
+    "ES6+: assíncrono + POO (25.6, 25.7)"
+  ],
+  "2026-10-15": [
+    "AJAX: fetch API + exceções (23.1, 23.2, 23.3, 23.4)"
+  ],
+  "2026-10-16": [
+    "TypeScript: tipos básicos + funções (26.1, 26.2, 26.3)"
+  ],
+  "2026-10-19": [
+    "TypeScript: casting, tipos customizados (26.4, 26.5)"
+  ],
+  "2026-10-20": [
+    "TypeScript: POO + interfaces (26.6, 26.7)"
+  ],
+  "2026-10-21": [
+    "TypeScript: DOM + exercício (26.8)"
+  ],
+  "2026-10-22": [
+    "OOP com JavaScript (24.1 a 24.7)"
+  ],
+  "2026-10-23": [
+    "React: JSX + componentes (28.1, 28.2)"
+  ],
+  "2026-10-26": [
+    "React: estado, eventos, useEffect (28.3, 28.4)"
+  ],
+  "2026-10-27": [
+    "React: listas + CSS Modules (28.5, 28.6)"
+  ],
+  "2026-10-28": [
+    "CSS in JS: Styled Components (29.1, 29.2, 29.3)"
+  ],
+  "2026-10-29": [
+    "Atomic Design + portfólio base (29.4 a 29.7)"
+  ],
+  "2026-10-30": [
+    "Redux: conceito + toolkit (30.1 a 30.5)"
+  ],
+  "2026-11-02": [
+    "Redux: seletores, estado, RTK Query (30.6 a 30.8)"
+  ],
+  "2026-11-03": [
+    "PROJETO 5 Parte 1 — filtros + cards (31.1 a 31.5)"
+  ],
+  "2026-11-04": [
+    "Projeto 5 P1 — Redux configurado (31.6 a 31.9)"
+  ],
+  "2026-11-05": [
+    "PROJETO 5 Parte 2 — CRUD completo (32.1 a 32.5)"
+  ],
+  "2026-11-06": [
+    "React Router + navegação (32.6, 32.7)"
+  ],
+  "2026-11-09": [
+    "Projeto 5 finalização (32.8, 32.9)"
+  ],
+  "2026-11-10": [
+    "Testes: React Testing Library (33.1, 33.2, 33.3)"
+  ],
+  "2026-11-11": [
+    "Testes com Redux + Mock Service Worker (33.4, 33.5, 33.6)"
+  ],
+  "2026-11-12": [
+    "Cypress E2E (34.1, 34.2, 34.3)"
+  ],
+  "2026-11-13": [
+    "Projeto 6 P1 — estrutura + header (35.1, 35.2, 35.3)"
+  ],
+  "2026-11-16": [
+    "Projeto 6 P1 — componentização (35.4 a 35.7)"
+  ],
+  "2026-11-17": [
+    "Projeto 6 P2 — página de detalhes (36.1 a 36.3)"
+  ],
+  "2026-11-18": [
+    "Projeto 6 P2 — galeria + API (36.4, 36.8)"
+  ],
+  "2026-11-19": [
+    "Projeto 6 P3 — Redux + RTK Query (37.1, 37.2)"
+  ],
+  "2026-11-20": [
+    "Setup projeto + modelagem banco (To-Do API)"
+  ],
+  "2026-11-23": [
+    "Endpoints CRUD (POST, GET, PUT, DELETE)"
+  ],
+  "2026-11-24": [
+    "Validações + tratamento de exceções"
+  ],
+  "2026-11-25": [
+    "Testes unitários"
+  ],
+  "2026-11-26": [
+    "Deploy + README profissional"
+  ],
+  "2026-11-27": [
+    "Setup React + TypeScript + estrutura"
+  ],
+  "2026-11-30": [
+    "Tela de listagem + criação de tarefas"
+  ],
+  "2026-12-01": [
+    "Integração com sua API (fetch/axios)"
+  ],
+  "2026-12-02": [
+    "Redux + filtros + responsividade"
+  ],
+  "2026-12-03": [
+    "Deploy no Vercel + README"
+  ],
+  "2026-12-04": [
+    "Spring Security + JWT no back-end"
+  ],
+  "2026-12-07": [
+    "Endpoint de login + registro"
+  ],
+  "2026-12-08": [
+    "Proteção de rotas no React"
+  ],
+  "2026-12-09": [
+    "Tela de admin vs user"
+  ],
+  "2026-12-10": [
+    "Testes + deploy"
+  ],
+  "2026-12-11": [
+    "Organizar repos do GitHub + README"
+  ],
+  "2026-12-14": [
+    "Criar/atualizar perfil do LinkedIn"
+  ],
+  "2026-12-15": [
+    "Escrever descrição dos projetos no LinkedIn"
+  ],
+  "2026-12-16": [
+    "Revisar os 3 projetos, corrigir bugs"
+  ],
+  "2026-12-17": [
+    "Simular entrevista (me manda as perguntas)"
+  ],
+  "2026-12-18": [
+    "Revisão de algoritmos (BigO, estruturas de dados)"
+  ],
+  "2026-12-21": [
+    "Praticar 2-3 exercícios no LeetCode (easy)"
+  ],
+  "2026-12-22": [
+    "🎄 Natal — descansado é programador melhor"
+  ],
+  "2026-12-23": [
+    "🎄 Natal"
+  ],
+  "2026-12-24": [
+    "Planejamento 2027 — próximos passos"
+  ],
+  "2026-12-25": [
+    "Review completo — o que aprendi, o que falta"
+  ],
+  "2026-12-28": [
+    "Atualizar currículo com as tecnologias aprendidas"
+  ],
+  "2026-12-29": [
+    "🎉 Virada do ano — você não é mais o mesmo programador de maio"
+  ],
+  "2026-12-30": [
+    "Revisão / Livre"
+  ],
+  "2026-12-31": [
+    "Revisão / Livre"
+  ]
+}
